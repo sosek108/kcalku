@@ -1,0 +1,13 @@
+[Unit]
+Description=Kcalku Calorie Tracker Telegram bot
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/calorie_tracker
+ExecStart=/opt/calorie_tracker/venv/bin/python main.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/calorie_tracker/.env
+
+[Install]
+WantedBy=multi-user.target
